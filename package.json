@@ -18,7 +18,7 @@
     "grunt-po2mo": "0.1.2"
   },
   "overrides": {
-    "form-data": "2.5.7"
+    "form-data": "4.0.7"
   },
   "engines": {
     "node": ">=0.8.0",
